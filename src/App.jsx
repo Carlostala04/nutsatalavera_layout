@@ -1,4 +1,5 @@
 import "./App.css";
+import emailjs from "@emailjs/browser";
 import Avocado from "./assets/Avocado";
 import Banana from "./assets/Banana";
 import Card from "./components/Card";
@@ -13,9 +14,31 @@ import Health from "./assets/Health";
 import Label from "./components/Labels";
 import PlaceItem from "./components/PlaceItem";
 import WhatsApp from "./assets/Whatsapp";
+import { useRef } from "react";
 function App() {
   const currentYear = new Date().getFullYear();
   const startYear = new Date(2016, 11, 10).getFullYear();
+  const form = useRef(); //Se crea una referencia del formulario para poder acceder al elemento form de HTML
+  const sendEmail = (e) => {
+    e.preventDefault();
+    emailjs
+      .sendForm(
+        import.meta.env.EMAILJS_SERVICE_ID,
+        import.meta.env.EMAILJS_TEMPLATE_ID,
+        form.current, //accedemos al formulario mediante current
+        {
+          publicKey: import.meta.env.EMAILJS_PUBLIC_KEY,
+        },
+      )
+      .then(() => {
+        alert("Mensaje enviado correctamente");
+        form.current.reset();
+      })
+      .catch((error) => {
+        console.error(error);
+        alert("El mensaje no pudo ser enviado");
+      });
+  };
   return (
     <>
       <Header />
@@ -238,7 +261,8 @@ function App() {
               />
             </div>
           </div>
-          <form action="" className="write-section-form">
+          {/**Enlazamos el formulario con la referenccia creada anteriormente */}
+          <form ref={form} onSubmit={sendEmail} className="write-section-form">
             <label htmlFor="name">Nombre Completo</label>
             <input
               name="name"
