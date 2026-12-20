@@ -32,7 +32,7 @@ function App() {
       )
       .then(() => {
         alert("Mensaje enviado correctamente");
-        form.current.reset();
+        form.current.reset(); // limpiamos los campos del formulario
       })
       .catch((error) => {
         console.error(error);
