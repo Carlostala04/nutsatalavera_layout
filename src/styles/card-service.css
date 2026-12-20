@@ -1,0 +1,33 @@
+.card-service-container {
+  background-color: var(--color-primary);
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 15px 10px 0px 10px;
+  transition: all 0.2s ease;
+}
+
+.card-service-container:hover {
+  box-shadow: 2px 3px 6px var(--color-primary);
+  transform: translateY(-5px);
+}
+
+.card-service-content {
+  width: 100%;
+  height: 50%;
+}
+
+.card-service-title {
+  color: #f3f3f1;
+  font-size: 1.6em;
+}
+
+.card-service-content p {
+  font-weight: 400;
+  color: #f3f3f1;
+  font-size: 1.2em;
+}
