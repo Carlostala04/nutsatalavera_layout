@@ -239,10 +239,10 @@ function App() {
           </div>
         </section>
         <section id="escribir" className="write-section">
-          <div className="write-section-description">
+          <div className="write-section-header">
             <div className="write-description">
-              <h3 className="write-description-title">Consultas</h3>
-              <h2 className="write-description-subtitle">
+              <h3 className="write-header-title">Consultas</h3>
+              <h2 className="write-header-subtitle">
                 ¿Tienes alguna duda? Escribeme
               </h2>
               <p className="write-description-text">
@@ -254,6 +254,7 @@ function App() {
                 Enviar WhatsApp
               </a>
               <img
+              className="write-avatar"
                 src="./public/Imagen_Nellya.png"
                 alt="imagen de formulario"
                 width={200}
