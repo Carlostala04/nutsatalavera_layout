@@ -313,9 +313,12 @@ section{
   object-fit: cover;
   object-position: 0px;
   animation: avatar-move 3s ease infinite alternate;
-  margin-top: 20px
+  margin-top: 20px;
+  transition: filter .2s ease;
 }
-
+.write-avatar:hover{
+  filter: drop-shadow(0px 0px 20px var(--color-secondary));
+}
 .write-section-form{
   display: flex;
   flex-direction: column;
