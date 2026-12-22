@@ -254,7 +254,7 @@ function App() {
                 Enviar WhatsApp
               </a>
               <img
-              className="write-avatar"
+                className="write-avatar"
                 src="./public/Imagen_Nellya.png"
                 alt="imagen de formulario"
                 width={200}
@@ -291,6 +291,19 @@ function App() {
           </form>
         </section>
       </main>
+      <footer>
+        <div className="footer-copyright">
+          <h4 className="copyright-text">
+            ©2026 Maria Anellya <span className="circle"></span> Nutricionista
+          </h4>
+        </div>
+        <div className="footer-links">
+              <a href="mailto:nutstalavera@hmail.com">nutstalavera@gmail.com</a>
+              <span className="circle">
+              </span>
+              <a href="#" target="_blank">Instagram @nutstalavera</a>
+        </div>
+      </footer>
     </>
   );
 }
